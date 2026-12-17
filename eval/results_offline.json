@@ -1,0 +1,62 @@
+[
+  {
+    "variant": "offline",
+    "model": "offline-rules",
+    "cases": 35,
+    "llm_failures": 0,
+    "accuracy": 1.0,
+    "confusion_matrix": {
+      "Hot": {
+        "Hot": 9,
+        "Warm": 0,
+        "Cold": 0,
+        "None": 0
+      },
+      "Warm": {
+        "Hot": 0,
+        "Warm": 12,
+        "Cold": 0,
+        "None": 0
+      },
+      "Cold": {
+        "Hot": 0,
+        "Warm": 0,
+        "Cold": 10,
+        "None": 0
+      }
+    },
+    "per_class": {
+      "Hot": {
+        "precision": 1.0,
+        "recall": 1.0
+      },
+      "Warm": {
+        "precision": 1.0,
+        "recall": 1.0
+      },
+      "Cold": {
+        "precision": 1.0,
+        "recall": 1.0
+      }
+    },
+    "field_accuracy": {
+      "budget_inr": 1.0,
+      "timeline_days": 1.0,
+      "decision_maker": 0.903,
+      "in_scope": 1.0
+    },
+    "routing_accuracy": 0.969,
+    "duplicate_accuracy": 1.0,
+    "latency_ms_mean": 0.3,
+    "latency_ms_p95": 0.4,
+    "cost_per_lead_usd": 0.0,
+    "failures": [
+      {
+        "id": 18,
+        "message": "Can you repair my washing machine?",
+        "expected": "Cold/human_review",
+        "got": "Cold/clarify"
+      }
+    ]
+  }
+]

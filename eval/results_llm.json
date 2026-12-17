@@ -1,0 +1,170 @@
+[
+  {
+    "variant": "gemini:v1",
+    "model": "gemini-3.1-flash-lite",
+    "cases": 35,
+    "llm_failures": 0,
+    "accuracy": 0.871,
+    "confusion_matrix": {
+      "Hot": {
+        "Hot": 6,
+        "Warm": 3,
+        "Cold": 0,
+        "None": 0
+      },
+      "Warm": {
+        "Hot": 0,
+        "Warm": 12,
+        "Cold": 0,
+        "None": 0
+      },
+      "Cold": {
+        "Hot": 0,
+        "Warm": 1,
+        "Cold": 9,
+        "None": 0
+      }
+    },
+    "per_class": {
+      "Hot": {
+        "precision": 1.0,
+        "recall": 0.667
+      },
+      "Warm": {
+        "precision": 0.75,
+        "recall": 1.0
+      },
+      "Cold": {
+        "precision": 1.0,
+        "recall": 0.9
+      }
+    },
+    "field_accuracy": {
+      "budget_inr": 1.0,
+      "timeline_days": 0.839,
+      "decision_maker": 0.839,
+      "in_scope": 0.935
+    },
+    "routing_accuracy": 0.812,
+    "duplicate_accuracy": 1.0,
+    "latency_ms_mean": 1452.8,
+    "latency_ms_p95": 1902.4,
+    "cost_per_lead_usd": 0.000331,
+    "failures": [
+      {
+        "id": 2,
+        "message": "I'm the owner of a dental clinic in Surat. Need a booking app urgently, budget Rs 1,50,000.",
+        "expected": "Hot/book_meeting",
+        "got": "Warm/clarify"
+      },
+      {
+        "id": 5,
+        "message": "We run a logistics firm and want to automate invoicing ASAP. Budget around 1.2 lakh.",
+        "expected": "Hot/book_meeting",
+        "got": "Warm/clarify"
+      },
+      {
+        "id": 11,
+        "message": "My shop needs SEO help, budget 20k, no rush.",
+        "expected": "Warm/follow_up",
+        "got": "Warm/clarify"
+      },
+      {
+        "id": 18,
+        "message": "Can you repair my washing machine?",
+        "expected": "Cold/human_review",
+        "got": "Cold/clarify"
+      },
+      {
+        "id": 19,
+        "message": "price?",
+        "expected": "Cold/clarify",
+        "got": "Warm/clarify"
+      },
+      {
+        "id": 23,
+        "message": "Can someone help with our online presence? sales are down",
+        "expected": "Warm/clarify",
+        "got": "Warm/human_review"
+      },
+      {
+        "id": 32,
+        "message": "hii sir mujhe apni dukan ke liye websit banwani hai jaldi, budjet 70 hazaar, main owner hu",
+        "expected": "Hot/book_meeting",
+        "got": "Warm/clarify"
+      }
+    ]
+  },
+  {
+    "variant": "gemini:v2",
+    "model": "gemini-3.1-flash-lite",
+    "cases": 35,
+    "llm_failures": 0,
+    "accuracy": 1.0,
+    "confusion_matrix": {
+      "Hot": {
+        "Hot": 9,
+        "Warm": 0,
+        "Cold": 0,
+        "None": 0
+      },
+      "Warm": {
+        "Hot": 0,
+        "Warm": 12,
+        "Cold": 0,
+        "None": 0
+      },
+      "Cold": {
+        "Hot": 0,
+        "Warm": 0,
+        "Cold": 10,
+        "None": 0
+      }
+    },
+    "per_class": {
+      "Hot": {
+        "precision": 1.0,
+        "recall": 1.0
+      },
+      "Warm": {
+        "precision": 1.0,
+        "recall": 1.0
+      },
+      "Cold": {
+        "precision": 1.0,
+        "recall": 1.0
+      }
+    },
+    "field_accuracy": {
+      "budget_inr": 1.0,
+      "timeline_days": 0.903,
+      "decision_maker": 0.742,
+      "in_scope": 0.968
+    },
+    "routing_accuracy": 0.906,
+    "duplicate_accuracy": 1.0,
+    "latency_ms_mean": 1464.1,
+    "latency_ms_p95": 1826.2,
+    "cost_per_lead_usd": 0.0003885,
+    "failures": [
+      {
+        "id": 11,
+        "message": "My shop needs SEO help, budget 20k, no rush.",
+        "expected": "Warm/follow_up",
+        "got": "Warm/clarify"
+      },
+      {
+        "id": 18,
+        "message": "Can you repair my washing machine?",
+        "expected": "Cold/human_review",
+        "got": "Cold/clarify"
+      },
+      {
+        "id": 23,
+        "message": "Can someone help with our online presence? sales are down",
+        "expected": "Warm/clarify",
+        "got": "Warm/human_review"
+      }
+    ]
+  }
+]
